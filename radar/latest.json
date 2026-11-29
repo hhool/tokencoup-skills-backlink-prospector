@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T01:07:41Z",
-  "date": "2026-11-28",
+  "generated_at": "2026-11-29T01:07:22Z",
+  "date": "2026-11-29",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 5,
-  "probed": 5,
+  "candidates_seen": 6,
+  "probed": 6,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 5
+    "kept": 4
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -25,14 +25,36 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 10,
-    "kept": 0
+    "raw": 9,
+    "kept": 2
    }
   }
  },
  "rows": [
   {
-   "term": "andrew wiggins",
+   "term": "AMEN",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 3,
+   "hit_titles": [
+    "Amen Bruh",
+    "Dragon Ball Super Tournament of Power Elimination Ring Out",
+    "Dragon Ball Super Tournament of Power Elimination Ring Out"
+   ],
+   "action": "已有库：出合集页/看板 + 内链 audio-editor 页"
+  },
+  {
+   "term": "Pennant",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "byrum brown",
    "sources": [
     "google_trends"
    ],
@@ -41,7 +63,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "brad pitt",
+   "term": "cody rhodes",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +72,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "colin simmons",
+   "term": "faizon brandon",
    "sources": [
     "google_trends"
    ],
@@ -59,16 +81,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "crown jewel 2026",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "submarine",
+   "term": "gage larvadain",
    "sources": [
     "google_trends"
    ],
