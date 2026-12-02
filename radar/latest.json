@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T01:21:59Z",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02T01:19:32Z",
+  "date": "2026-12-02",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 8,
-  "probed": 8,
+  "candidates_seen": 5,
+  "probed": 5,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 7
+    "kept": 3
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -21,18 +21,18 @@
    },
    "tiktok_hashtags": {
     "status": "unavailable",
-    "error": "HTTP Error 404: Not Found"
+    "error": "Expecting value: line 1 column 1 (char 0)"
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 8,
-    "kept": 1
+    "raw": 9,
+    "kept": 2
    }
   }
  },
  "rows": [
   {
-   "term": "Quick crash course",
+   "term": "Diarrhea",
    "sources": [
     "9gag_hot"
    ],
@@ -41,7 +41,16 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "charlie sheen",
+   "term": "Finally",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "cedric coward",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +59,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "huevo",
+   "term": "ivica zubac",
    "sources": [
     "google_trends"
    ],
@@ -59,43 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "john collins",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "kate middleton",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "pittsburgh penguins",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "tetairoa mcmillan",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "wheeloffortune",
+   "term": "pascal siakam",
    "sources": [
     "google_trends"
    ],
