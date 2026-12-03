@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T01:19:32Z",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03T01:21:57Z",
+  "date": "2026-12-03",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 5,
-  "probed": 5,
+  "candidates_seen": 9,
+  "probed": 9,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 3
+    "kept": 7
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -21,18 +21,18 @@
    },
    "tiktok_hashtags": {
     "status": "unavailable",
-    "error": "Expecting value: line 1 column 1 (char 0)"
+    "error": "HTTP Error 404: Not Found"
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 9,
+    "raw": 10,
     "kept": 2
    }
   }
  },
  "rows": [
   {
-   "term": "Diarrhea",
+   "term": "Original Antifa",
    "sources": [
     "9gag_hot"
    ],
@@ -41,9 +41,18 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "Finally",
+   "term": "Right away",
    "sources": [
     "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "athletico",
+   "sources": [
+    "google_trends"
    ],
    "hits": 0,
    "hit_titles": [],
@@ -59,7 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "ivica zubac",
+   "term": "college basketball rankings",
    "sources": [
     "google_trends"
    ],
@@ -68,7 +77,34 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "pascal siakam",
+   "term": "gremio",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "jean dujardin",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "notre dame basketball",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "tacko fall",
    "sources": [
     "google_trends"
    ],
