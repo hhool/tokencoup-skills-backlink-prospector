@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T01:21:57Z",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T01:28:53Z",
+  "date": "2026-12-04",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 9,
-  "probed": 9,
+  "candidates_seen": 8,
+  "probed": 8,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 7
+    "kept": 8
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -25,32 +25,14 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 10,
-    "kept": 2
+    "raw": 8,
+    "kept": 0
    }
   }
  },
  "rows": [
   {
-   "term": "Original Antifa",
-   "sources": [
-    "9gag_hot"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "Right away",
-   "sources": [
-    "9gag_hot"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "athletico",
+   "term": "charissa thompson",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +41,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "cedric coward",
+   "term": "clay aiken",
    "sources": [
     "google_trends"
    ],
@@ -68,7 +50,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "college basketball rankings",
+   "term": "davante adams",
    "sources": [
     "google_trends"
    ],
@@ -77,7 +59,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "gremio",
+   "term": "edvinsson",
    "sources": [
     "google_trends"
    ],
@@ -86,7 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "jean dujardin",
+   "term": "justin tucker",
    "sources": [
     "google_trends"
    ],
@@ -95,7 +77,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "notre dame basketball",
+   "term": "kaylee hartung",
    "sources": [
     "google_trends"
    ],
@@ -104,7 +86,16 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "tacko fall",
+   "term": "kendall jenner",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "loteria nacional",
    "sources": [
     "google_trends"
    ],
