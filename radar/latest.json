@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T01:28:53Z",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T01:07:29Z",
+  "date": "2026-12-05",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 8,
-  "probed": 8,
+  "candidates_seen": 10,
+  "probed": 10,
   "sources": {
    "google_trends": {
     "status": "ok",
@@ -25,14 +25,32 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 8,
-    "kept": 0
+    "raw": 9,
+    "kept": 2
    }
   }
  },
  "rows": [
   {
-   "term": "charissa thompson",
+   "term": "2 Fast 2 Foolish",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "True story",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "braylon mullins",
    "sources": [
     "google_trends"
    ],
@@ -41,7 +59,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "clay aiken",
+   "term": "dominick barlow",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "davante adams",
+   "term": "husker volleyball",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +77,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "edvinsson",
+   "term": "kentavious caldwell",
    "sources": [
     "google_trends"
    ],
@@ -68,7 +86,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "justin tucker",
+   "term": "kurtis rourke",
    "sources": [
     "google_trends"
    ],
@@ -77,7 +95,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "kaylee hartung",
+   "term": "munford high school football",
    "sources": [
     "google_trends"
    ],
@@ -86,7 +104,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "kendall jenner",
+   "term": "ncaa",
    "sources": [
     "google_trends"
    ],
@@ -95,7 +113,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "loteria nacional",
+   "term": "princeton high school football",
    "sources": [
     "google_trends"
    ],
