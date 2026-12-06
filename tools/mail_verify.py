@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""读取 poki2.online@gmail.com 收件箱，抓注册验证链接。
+"""读取当前站点的 Gmail 收件箱，抓注册验证链接。
 
-凭据来源（按优先级）：
-  1) 环境变量 POKI2_GMAIL_APP_PASSWORD
-  2) ~/.sextant/poki2-gmail.env 里的 export POKI2_GMAIL_APP_PASSWORD=...
+站点默认 poki2；用 --site kidstravellab 或 MAIL_SITE=kidstravellab 切换。
+凭据来源与站点注册表见 identity.py（每站一个 ~/.sextant/<site>-gmail.env）。
 
 用法：
   python3 mail_verify.py --list                 # 最近 30 分钟收到的信（发件人/主题）
+  python3 mail_verify.py --site kidstravellab --list
   python3 mail_verify.py --domain reddit.com --wait 180   # 等并抓该站验证链接
 """
 import argparse
@@ -22,9 +22,8 @@ from datetime import datetime, timedelta, timezone
 from email.header import decode_header
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from identity import identity, require_password, ENV_FILE  # noqa: E402
+from identity import identity, require_password  # noqa: E402
 
-EMAIL_ADDR = identity()["email"]
 LINK_KEYS = ("verify", "confirm", "activate", "activation", "validate",
              "registration", "welcome", "onboard", "magic", "token")
 
@@ -34,13 +33,16 @@ def now_iso():
 
 
 def load_password():
+    """保持无参数签名：reg_runner.py 直接 import 调用。站点由 MAIL_SITE 决定。"""
     i = identity()
-    return i["password"], ("env" if os.environ.get("POKI2_GMAIL_APP_PASSWORD") else i["env_file"])
+    return i["password"], ("env" if os.environ.get(i["env_prefix"] + "_APP_PASSWORD")
+                           else i["env_file"])
 
 
 def connect(pw):
+    """保持无参数签名：reg_runner.py 直接 import 调用。"""
     m = imaplib.IMAP4_SSL("imap.gmail.com", 993, timeout=30)
-    m.login(EMAIL_ADDR, pw)
+    m.login(identity()["email"], pw)
     return m
 
 
@@ -120,6 +122,7 @@ def fetch_recent(m, minutes=30, want_domain="", limit=20):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--site", default="", help="邮件站点（默认 poki2；可选 kidstravellab）")
     ap.add_argument("--domain", default="", help="只看该域名的验证信")
     ap.add_argument("--minutes", type=int, default=30)
     ap.add_argument("--wait", type=int, default=0, help="轮询等待秒数")
@@ -128,7 +131,15 @@ def main():
     ap.add_argument("--json-out", default="")
     a = ap.parse_args()
 
-    _, err = require_password()
+    # --site 显式指定时写入进程环境，供无参数的 load_password()/connect() 读取，
+    # 保持 reg_runner.py 的调用签名不变。
+    if a.site:
+        os.environ["MAIL_SITE"] = a.site
+    try:
+        _, err = require_password()
+    except ValueError as e:
+        print(e, file=sys.stderr)
+        return 2
     if err:
         print(err, file=sys.stderr)
         return 2
