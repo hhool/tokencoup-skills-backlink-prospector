@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T01:07:50Z",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08T01:08:00Z",
+  "date": "2026-12-08",
   "api_base": "https://soundbuttons.cc",
   "candidates_seen": 6,
   "probed": 6,
@@ -9,7 +9,7 @@
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 6
+    "kept": 5
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -25,14 +25,23 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 6,
-    "kept": 0
+    "raw": 9,
+    "kept": 1
    }
   }
  },
  "rows": [
   {
-   "term": "bills schedule",
+   "term": "Strong girl",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "bobby portis",
    "sources": [
     "google_trends"
    ],
@@ -41,7 +50,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "dalton schultz",
+   "term": "raptors",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +59,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "jaylen warren",
+   "term": "tyrese haliburton",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "patriots schedule",
+   "term": "usaid",
    "sources": [
     "google_trends"
    ],
@@ -68,16 +77,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "roman wilson",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "rosario central",
+   "term": "wheeloffortune",
    "sources": [
     "google_trends"
    ],
