@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T01:08:00Z",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T01:07:32Z",
+  "date": "2026-12-09",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 6,
-  "probed": 6,
+  "candidates_seen": 5,
+  "probed": 5,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 5
+    "kept": 4
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -17,7 +17,7 @@
    },
    "know_your_meme": {
     "status": "unavailable",
-    "error": "HTTP Error 404: Not Found"
+    "error": "The read operation timed out"
    },
    "tiktok_hashtags": {
     "status": "unavailable",
@@ -25,14 +25,14 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 9,
+    "raw": 8,
     "kept": 1
    }
   }
  },
  "rows": [
   {
-   "term": "Strong girl",
+   "term": "Good ridd u00e4nce",
    "sources": [
     "9gag_hot"
    ],
@@ -41,7 +41,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "bobby portis",
+   "term": "mackenzie shirilla",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +50,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "raptors",
+   "term": "millonarios",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +59,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "tyrese haliburton",
+   "term": "mitchell robinson",
    "sources": [
     "google_trends"
    ],
@@ -68,16 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "usaid",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "wheeloffortune",
+   "term": "neemias queta",
    "sources": [
     "google_trends"
    ],
