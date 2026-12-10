@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T01:07:32Z",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T01:14:15Z",
+  "date": "2026-12-10",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 5,
-  "probed": 5,
+  "candidates_seen": 6,
+  "probed": 6,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 4
+    "kept": 6
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -17,7 +17,7 @@
    },
    "know_your_meme": {
     "status": "unavailable",
-    "error": "The read operation timed out"
+    "error": "HTTP Error 404: Not Found"
    },
    "tiktok_hashtags": {
     "status": "unavailable",
@@ -26,22 +26,13 @@
    "9gag_hot": {
     "status": "ok",
     "raw": 8,
-    "kept": 1
+    "kept": 0
    }
   }
  },
  "rows": [
   {
-   "term": "Good ridd u00e4nce",
-   "sources": [
-    "9gag_hot"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "mackenzie shirilla",
+   "term": "jessica alba",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +41,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "millonarios",
+   "term": "kardashians",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +50,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "mitchell robinson",
+   "term": "kris jenner",
    "sources": [
     "google_trends"
    ],
@@ -68,7 +59,25 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "neemias queta",
+   "term": "kylie jenner",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "nico hischier",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "wayne gretzky",
    "sources": [
     "google_trends"
    ],
