@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T01:14:15Z",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-11T01:13:18Z",
+  "date": "2026-12-11",
   "api_base": "https://soundbuttons.cc",
   "candidates_seen": 6,
   "probed": 6,
@@ -9,7 +9,7 @@
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 6
+    "kept": 5
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -25,14 +25,27 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 8,
-    "kept": 0
+    "raw": 7,
+    "kept": 1
    }
   }
  },
  "rows": [
   {
-   "term": "jessica alba",
+   "term": "Well",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 3,
+   "hit_titles": [
+    "Mission Failed well get em next time Sound Effect",
+    "Mission Failed well get them next time Funny Meme",
+    "Mission Failed Well Get Em Next Time"
+   ],
+   "action": "已有库：出合集页/看板 + 内链 audio-editor 页"
+  },
+  {
+   "term": "elizabeth banks",
    "sources": [
     "google_trends"
    ],
@@ -41,7 +54,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "kardashians",
+   "term": "justice",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +63,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "kris jenner",
+   "term": "mack hollins",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +72,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "kylie jenner",
+   "term": "pats",
    "sources": [
     "google_trends"
    ],
@@ -68,16 +81,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "nico hischier",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "wayne gretzky",
+   "term": "ryan fitzpatrick",
    "sources": [
     "google_trends"
    ],

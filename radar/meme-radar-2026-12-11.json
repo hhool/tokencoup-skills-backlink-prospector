@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "generated_at": "2026-12-11T01:13:18Z",
+  "date": "2026-12-11",
+  "api_base": "https://soundbuttons.cc",
+  "candidates_seen": 6,
+  "probed": 6,
+  "sources": {
+   "google_trends": {
+    "status": "ok",
+    "raw": 10,
+    "kept": 5
+   },
+   "reddit_rising": {
+    "status": "unavailable",
+    "error": "all reddit subs failed"
+   },
+   "know_your_meme": {
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "tiktok_hashtags": {
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "9gag_hot": {
+    "status": "ok",
+    "raw": 7,
+    "kept": 1
+   }
+  }
+ },
+ "rows": [
+  {
+   "term": "Well",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 3,
+   "hit_titles": [
+    "Mission Failed well get em next time Sound Effect",
+    "Mission Failed well get them next time Funny Meme",
+    "Mission Failed Well Get Em Next Time"
+   ],
+   "action": "已有库：出合集页/看板 + 内链 audio-editor 页"
+  },
+  {
+   "term": "elizabeth banks",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "justice",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "mack hollins",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "pats",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "ryan fitzpatrick",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  }
+ ]
+}
