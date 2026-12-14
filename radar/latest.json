@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T01:13:51Z",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-14T01:15:27Z",
+  "date": "2026-12-14",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 10,
-  "probed": 10,
+  "candidates_seen": 7,
+  "probed": 7,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 8
+    "kept": 6
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -25,23 +25,14 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 8,
-    "kept": 2
+    "raw": 9,
+    "kept": 1
    }
   }
  },
  "rows": [
   {
-   "term": "2025 heisman winner",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "Clayface",
+   "term": "Dugong",
    "sources": [
     "9gag_hot"
    ],
@@ -50,16 +41,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "Hands Down",
-   "sources": [
-    "9gag_hot"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "holly rowe",
+   "term": "christian watson",
    "sources": [
     "google_trends"
    ],
@@ -68,7 +50,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "nauctis precon leak",
+   "term": "drew carey",
    "sources": [
     "google_trends"
    ],
@@ -77,7 +59,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "ohio state heisman winners",
+   "term": "ecuador president",
    "sources": [
     "google_trends"
    ],
@@ -86,7 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "severance",
+   "term": "microsoft outage",
    "sources": [
     "google_trends"
    ],
@@ -95,7 +77,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "snow globe town",
+   "term": "packers schedule",
    "sources": [
     "google_trends"
    ],
@@ -104,16 +86,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "tony dorsett",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "travis hunter",
+   "term": "tarkov servers",
    "sources": [
     "google_trends"
    ],
