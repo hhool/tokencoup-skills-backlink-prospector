@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T01:12:31Z",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T01:06:31Z",
+  "date": "2026-12-16",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 7,
-  "probed": 7,
+  "candidates_seen": 9,
+  "probed": 9,
   "sources": {
    "google_trends": {
     "status": "ok",
@@ -25,14 +25,32 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 9,
-    "kept": 0
+    "raw": 10,
+    "kept": 2
    }
   }
  },
  "rows": [
   {
-   "term": "david corenswet",
+   "term": "Dont Panic",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "Mars sunset",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "carolina hurricanes",
    "sources": [
     "google_trends"
    ],
@@ -41,7 +59,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "florida panthers",
+   "term": "clemson basketball",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "jacksonville jaguars stadium",
+   "term": "dayton basketball",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +77,20 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "jaylen warren",
+   "term": "duke",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 3,
+   "hit_titles": [
+    "SKIBIDIDUKEN",
+    "Duke Fishron Hit/Damage (Terraria)",
+    "Duke Fishron Kill/Death Scream (Terraria)"
+   ],
+   "action": "已有库：出合集页/看板 + 内链 audio-editor 页"
+  },
+  {
+   "term": "jenny mollen",
    "sources": [
     "google_trends"
    ],
@@ -68,7 +99,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "liam coen",
+   "term": "matt able",
    "sources": [
     "google_trends"
    ],
@@ -77,16 +108,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "michael gross",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "raptors",
+   "term": "ryan seacrest",
    "sources": [
     "google_trends"
    ],
