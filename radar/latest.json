@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T01:06:31Z",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17T01:06:29Z",
+  "date": "2026-12-17",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 9,
-  "probed": 9,
+  "candidates_seen": 12,
+  "probed": 12,
   "sources": {
    "google_trends": {
     "status": "ok",
@@ -26,13 +26,13 @@
    "9gag_hot": {
     "status": "ok",
     "raw": 10,
-    "kept": 2
+    "kept": 5
    }
   }
  },
  "rows": [
   {
-   "term": "Dont Panic",
+   "term": "Aging like fine milk",
    "sources": [
     "9gag_hot"
    ],
@@ -41,7 +41,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "Mars sunset",
+   "term": "Ever first kamehameha",
    "sources": [
     "9gag_hot"
    ],
@@ -50,7 +50,34 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "carolina hurricanes",
+   "term": "Officer Look",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "Thats Rather Depressing",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "Women Logic",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "cowboy state daily",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +86,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "clemson basketball",
+   "term": "jeopardy",
    "sources": [
     "google_trends"
    ],
@@ -68,7 +95,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "dayton basketball",
+   "term": "joanna gaines",
    "sources": [
     "google_trends"
    ],
@@ -77,20 +104,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "duke",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 3,
-   "hit_titles": [
-    "SKIBIDIDUKEN",
-    "Duke Fishron Hit/Damage (Terraria)",
-    "Duke Fishron Kill/Death Scream (Terraria)"
-   ],
-   "action": "已有库：出合集页/看板 + 内链 audio-editor 页"
-  },
-  {
-   "term": "jenny mollen",
+   "term": "love actually cast",
    "sources": [
     "google_trends"
    ],
@@ -99,7 +113,16 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "matt able",
+   "term": "mike conley",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "novena colombiana",
    "sources": [
     "google_trends"
    ],
