@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T01:06:32Z",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T01:06:51Z",
+  "date": "2026-12-24",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 4,
-  "probed": 4,
+  "candidates_seen": 11,
+  "probed": 11,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 4
+    "kept": 9
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -17,7 +17,7 @@
    },
    "know_your_meme": {
     "status": "unavailable",
-    "error": "HTTP Error 404: Not Found"
+    "error": "The read operation timed out"
    },
    "tiktok_hashtags": {
     "status": "unavailable",
@@ -25,14 +25,36 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 8,
-    "kept": 0
+    "raw": 9,
+    "kept": 2
    }
   }
  },
  "rows": [
   {
-   "term": "jumanji open world",
+   "term": "Hihihi",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 3,
+   "hit_titles": [
+    "Hihihihahaha (Anime Girl Laughing)",
+    "Hihihihhahah Hahahaa Anime Girl",
+    "Hihihihhahah Hahahaa Anime Girl"
+   ],
+   "action": "已有库：出合集页/看板 + 内链 audio-editor 页"
+  },
+  {
+   "term": "Marry Christmas",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "ausar thompson",
    "sources": [
     "google_trends"
    ],
@@ -41,7 +63,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "netflix movies",
+   "term": "bill murray",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +72,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "sheng thao",
+   "term": "harry potter coffee creamer",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +81,52 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "united arab emirates",
+   "term": "incredible hulk coaster",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "jesse legree",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "jonathan kolb",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "josh hartnett",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "ryan seacrest",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "will ferrell",
    "sources": [
     "google_trends"
    ],
