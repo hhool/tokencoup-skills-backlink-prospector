@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T01:06:52Z",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T01:06:34Z",
+  "date": "2026-12-31",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 11,
-  "probed": 11,
+  "candidates_seen": 4,
+  "probed": 4,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 9
+    "kept": 4
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -25,36 +25,14 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 9,
-    "kept": 2
+    "raw": 8,
+    "kept": 0
    }
   }
  },
  "rows": [
   {
-   "term": "Damn",
-   "sources": [
-    "9gag_hot"
-   ],
-   "hits": 3,
-   "hit_titles": [
-    "Tiktok Damn Meme",
-    "I'll Be Damned Music Meme Tiktok",
-    "Gah damn from Tiktok sped up and slowed down"
-   ],
-   "action": "已有库：出合集页/看板 + 内链 audio-editor 页"
-  },
-  {
-   "term": "Ooouuch",
-   "sources": [
-    "9gag_hot"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "desmond bane",
+   "term": "harry hamlin",
    "sources": [
     "google_trends"
    ],
@@ -63,7 +41,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "ella purnell",
+   "term": "heisman trophy",
    "sources": [
     "google_trends"
    ],
@@ -72,7 +50,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "harlan coben",
+   "term": "wizards",
    "sources": [
     "google_trends"
    ],
@@ -81,52 +59,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "iowa state basketball",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "marketwatch",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "norman powell",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "rutgers basketball",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "seth doege",
-   "sources": [
-    "google_trends"
-   ],
-   "hits": 0,
-   "hit_titles": [],
-   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
-  },
-  {
-   "term": "sidney crosby",
+   "term": "youtubetv",
    "sources": [
     "google_trends"
    ],
