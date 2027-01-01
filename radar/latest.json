@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T01:06:34Z",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T01:06:56Z",
+  "date": "2027-01-01",
   "api_base": "https://soundbuttons.cc",
-  "candidates_seen": 4,
-  "probed": 4,
+  "candidates_seen": 13,
+  "probed": 13,
   "sources": {
    "google_trends": {
     "status": "ok",
     "raw": 10,
-    "kept": 4
+    "kept": 10
    },
    "reddit_rising": {
     "status": "unavailable",
@@ -25,14 +25,41 @@
    },
    "9gag_hot": {
     "status": "ok",
-    "raw": 8,
-    "kept": 0
+    "raw": 9,
+    "kept": 3
    }
   }
  },
  "rows": [
   {
-   "term": "harry hamlin",
+   "term": "Anything",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "Educational",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "Usefulness",
+   "sources": [
+    "9gag_hot"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "andrew whitworth",
    "sources": [
     "google_trends"
    ],
@@ -41,7 +68,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "heisman trophy",
+   "term": "domantas sabonis",
    "sources": [
     "google_trends"
    ],
@@ -50,7 +77,7 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "wizards",
+   "term": "george clooney",
    "sources": [
     "google_trends"
    ],
@@ -59,7 +86,61 @@
    "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
   },
   {
-   "term": "youtubetv",
+   "term": "gucci stock",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "james garner",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "lamar jackson",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "netflix movies",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "richard sherman",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "uber ride",
+   "sources": [
+    "google_trends"
+   ],
+   "hits": 0,
+   "hit_titles": [],
+   "action": "缺口：CC0 补源进候选池（贴合调性才收，不硬凑）"
+  },
+  {
+   "term": "western kentucky basketball",
    "sources": [
     "google_trends"
    ],
